@@ -1,0 +1,7 @@
+[
+  { "id": 1, "productName": "Ergonomic Chair", "category": "Furniture", "price": 199.99, "supplier": "Global Office" },
+  { "id": 2, "productName": "Standing Desk", "category": "Furniture", "price": 399.99, "supplier": "Workspace Co" },
+  { "id": 3, "productName": "Wireless Mouse", "category": "Electronics", "price": 29.99, "supplier": "TechSource" },
+  { "id": 4, "productName": "Mechanical Keyboard", "category": "Electronics", "price": 89.99, "supplier": "KeyPro" },
+  { "id": 5, "productName": "Office Lamp", "category": "Lighting", "price": 49.99, "supplier": "BrightHome" }
+]
